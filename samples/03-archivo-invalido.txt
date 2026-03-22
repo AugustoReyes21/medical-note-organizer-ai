@@ -1,0 +1,1 @@
+Este archivo sirve para demostrar el error controlado por formato no soportado.
